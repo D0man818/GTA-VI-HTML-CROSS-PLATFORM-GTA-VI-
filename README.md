@@ -8,12 +8,12 @@ Ez egy open source webbönésző alapú (html) gta vi másolat  nyilt forráskó
 
 
 
-Tutorial a használat-hoz és letöltéshez: Issues tölds-d le a GTA6.ZIP-et csomagold ki a full code.txt az maga a kód 
+TUTO: Download the file extract and open GTA VI.html
 
-És a GTA VI.html-re kattintva indul a game
+tuto: Tolds-d le a zipet csomagold ki és nyisd meg a gta vi.html-t
 
 
+Please note: an internet connection is required to start the game.
 
-Tutorial for downloading and usage: Go to 'Issues', download 'GTA6.ZIP', and extract it. 'full code.txt' contains the actual code.
 
-Click on 'GTA VI.html' to start the game.
+figyelem a játék iinditásához kell internet
